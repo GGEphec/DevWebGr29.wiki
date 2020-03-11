@@ -31,6 +31,10 @@ Pour la Gestion des bases de données, nous avons choisi d’utiliser MySQL, voi
 9. Liberté de l’Open Source 
 10. Adapté à notre projet, fonctionne bien avec le node.js
 
+
+***
+
+
 ## Front-End : Vue
 Pour la partie front-end de notre application, nous avons décidé de nous tourner vers Vue qui nous semble le plus adapté pour diverses raisons que nous allons détailler ci-dessous. Ce choix technologique s’est fait principalement entre 2 possibilités parmi tant d’autres qui se présentaient à nous, c’est-à-dire entre Vue et Angular.
 
