@@ -10,7 +10,7 @@ Pour limiter les mauvaises manipulation de la base de données, celle-ci dispose
 - Secrétariat : READ et WRITE sur eleves
 - Direction : READ et WRITe sur toutes les tables exceptées la table utilisateurs
 
-De plus des logs de la base de données seront sauvegardés.
+De plus des logs de la base de données seront sauvegardés. La base de donnée sera sauvegardée tous les soirs et sera récupérable durant une semaine.
 
 Afin d'éviter des SQL injections, nous limiterons et validerons les données entrées via des patterns dans le formulaire ainsi qu'une vérification dans l'API avant l'envoi de la requête. 
 
