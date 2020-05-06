@@ -8,7 +8,7 @@ Les mots de passe stockés doivent être hachés.
 Pour limiter les mauvaises manipulation de la base de données, celle-ci disposera de groupe d'utilisateur ayant des droits spécifiques selon les tables.
 - Garderie : READ sur eleves et WRITE sur garderie
 - Secrétariat : READ et WRITE sur eleves
-- Direction : READ et WRITe sur toutes les tables exceptées la table utilisateurs
+- Direction : READ et WRITE sur toutes les tables exceptées la table utilisateurs
 
 De plus des logs de la base de données seront sauvegardés. La base de donnée sera sauvegardée tous les soirs et sera récupérable durant une semaine.
 
