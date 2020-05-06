@@ -3,7 +3,7 @@ Notre application étant destinée à être utilisée en interne, au sein de l'�
 Avoir un token pour obliger la connexion d'un utilisateur, et ce afin de savoir retracer quelles ont été ses actions.
 Limiter la validité de ce token à 12h pour les rôles de secrétaires et de direction, et à 2h pour le rôle de garderie.
 
-Les mots de passe stockés doivent être hashés.
+Les mots de passe stockés doivent être hachés.
 
 Pour limiter les mauvaises manipulation de la base de données, celle-ci disposera de groupe d'utilisateur ayant des droits spécifiques selon les tables.
 - Garderie : READ sur eleves et WRITE sur garderie
