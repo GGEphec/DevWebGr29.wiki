@@ -3,10 +3,12 @@ Notre application étant destinée à être utilisée en interne, au sein de l'�
 Les principales données à protéger sont les données concernant les enfants et les parents. Celles-ci se trouvent dans la base de données. Avec la loi RGPD, ces données sont d'autant plus précieuses. Le plus gros risque serait que ces données soient volées et/ou publiées. 
 Le risque que cela arrive est assez faible étant donné l'utilisation de l'application uniquement en interne, sur des machines internes, mais pas nul.
 
+Les données liées aux comptes utilisateurs sont aussi importantes étant données que des droits sont attribués en fonction du compte avec lequel on se connecte. C'est pourquoi les mots de passe stockés seront hachés.
+
 Avoir un token pour obliger la connexion d'un utilisateur, et ce afin de savoir retracer quelles ont été ses actions.
 Limiter la validité de ce token à 12h pour les rôles de secrétaires et de direction, et à 2h pour le rôle de garderie.
 
-Les mots de passe stockés doivent être hachés.
+
 
 Pour limiter les mauvaises manipulation de la base de données, celle-ci disposera de groupe d'utilisateur ayant des droits spécifiques selon les tables.
 - Garderie : READ sur eleves et WRITE sur garderie
