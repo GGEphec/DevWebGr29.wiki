@@ -6,5 +6,6 @@
 * DIEUZEIDE Gaël
 * GORTZ Gaëtan
 
-### _Presentation du projet_
-Le projet est de réaliser une application web permettant de gérer la garderie d'une école. Il faut donc que les surveillantes de la garderie puissent via l'application encoder les arriver et les départs des enfants. En fonction de cela, les factures seront envoyées aux parents. Il faut également que des enfants puissent être rajouter ou modifier par le secrétariat.
+### _Présentation du projet_
+Le projet est de réaliser une application web permettant de gérer les départs et arrivées à la garderie d'une école. Il faut donc que les surveillant(e)s de la garderie puissent via l'application encoder les arrivées et les départs des enfants. Il faut également que des modifications puissent être apportées par le secrétariat, et que la direction puisse ajouter des élèves en cas de nouvelles inscriptions.
+Au niveau du stockage des données et de l'application, ces dernières se feront sur le serveur interne de l'école.
