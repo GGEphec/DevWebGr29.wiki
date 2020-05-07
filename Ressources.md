@@ -31,7 +31,6 @@
 - https://usefulangle.com/post/187/nodejs-get-date-time
 - https://developer.mozilla.org/fr/docs/Web/HTML/Element/Input/date
 - 
-- 
 
 ## Express
 - https://expressjs.com/en/starter/generator.html## previous-hello-world-next-basic-routing
@@ -40,6 +39,7 @@
 - https://expressjs.com/fr/guide/using-middleware.html
 - https://expressjs.com/fr/4x/api.html## res.redirect
 - https://openclassrooms.com/fr/courses/1056721-des-applications-ultra-rapides-avec-node-js/1057503-le-framework-express-js
+- 
 
 
 
@@ -47,6 +47,8 @@
 - https://blog.jscrambler.com/vue-js-authentication-system-with-node-js-backend/
 - https://codeshack.io/basic-login-system-nodejs-express-mysql/
 - https://www.digitalocean.com/community/tutorials/build-and-understand-a-simple-nodejs-website-with-user-authentication?fbclid=IwAR2txpumXkQGKFnEKzmD2wrZZbmp9FLAEG9oinrTWeWF_bJXZtmZjCH6toE
+- 
 
 ## Autres
 - https://thisdavej.com/copy-table-in-excel-and-paste-as-a-markdown-table/
+- 
