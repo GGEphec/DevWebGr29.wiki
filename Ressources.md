@@ -1,4 +1,4 @@
-#NodeJS - Structure des fichiers
+## NodeJS - Structure des fichiers
 - https://www.jetbrains.com/help/webstorm/developing-node-js-applications.html
 - https://medium.com/@niclupien/comment-structurer-son-code-avec-node-js-a377d0cb0869
 - https://vegibit.com/render-html-in-node-js/
@@ -8,20 +8,20 @@
 - https://cours.brosseau.ovh/tp/vuejs/tp2.html
 - https://expressjs.com/fr/guide/using-middleware.html
 - 
-#NodeJS – Https Server
+## NodeJS – Https Server
 - https://nodejs.org/en/knowledge/HTTP/servers/how-to-create-a-HTTPS-server/
-#NodeJS – Insert data in DB
+## NodeJS – Insert data in DB
 - https://bytutorial.com/blogs/vuejs/how-to-create-auto-complete-textbox-in-vuejs
-#NodeJs – Error Messages
+## NodeJs – Error Messages
 - https://www.w3schools.com/tags/ref_httpmessages.asp
 - 
 
-#MySQL
+## MySQL
 - https://www.w3schools.com/sql/func_mysql_date_format.asp
 - https://docs.phpmyadmin.net/fr/latest/privileges.html
 - 
 
-#Pug
+## Pug
 - https://blog.ippon.fr/2018/07/03/introduction-a-pug/
 - https://pugjs.org/language/attributes.html
 - https://medium.com/@nima.2004hkh/create-your-first-login-page-with-exprerssjs-pug-f42250229486
@@ -33,20 +33,20 @@
 - 
 - 
 
-#Express
-- https://expressjs.com/en/starter/generator.html#previous-hello-world-next-basic-routing
+## Express
+- https://expressjs.com/en/starter/generator.html## previous-hello-world-next-basic-routing
 - https://expressjs.com/fr/guide/using-template-engines.html
-- https://expressjs.com/fr/4x/api.html#app
+- https://expressjs.com/fr/4x/api.html## app
 - https://expressjs.com/fr/guide/using-middleware.html
-- https://expressjs.com/fr/4x/api.html#res.redirect
+- https://expressjs.com/fr/4x/api.html## res.redirect
 - https://openclassrooms.com/fr/courses/1056721-des-applications-ultra-rapides-avec-node-js/1057503-le-framework-express-js
 
 
 
-#Pages de login en vue.js
+## Pages de login en vue.js
 - https://blog.jscrambler.com/vue-js-authentication-system-with-node-js-backend/
 - https://codeshack.io/basic-login-system-nodejs-express-mysql/
 - https://www.digitalocean.com/community/tutorials/build-and-understand-a-simple-nodejs-website-with-user-authentication?fbclid=IwAR2txpumXkQGKFnEKzmD2wrZZbmp9FLAEG9oinrTWeWF_bJXZtmZjCH6toE
 
-#Autres
+## Autres
 - https://thisdavej.com/copy-table-in-excel-and-paste-as-a-markdown-table/
