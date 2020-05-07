@@ -33,11 +33,11 @@
 - 
 
 ## Express
-- https://expressjs.com/en/starter/generator.html## previous-hello-world-next-basic-routing
+- https://expressjs.com/en/starter/generator.html#previous-hello-world-next-basic-routing
 - https://expressjs.com/fr/guide/using-template-engines.html
-- https://expressjs.com/fr/4x/api.html## app
+- https://expressjs.com/fr/4x/api.html#app
 - https://expressjs.com/fr/guide/using-middleware.html
-- https://expressjs.com/fr/4x/api.html## res.redirect
+- https://expressjs.com/fr/4x/api.html#res.redirect
 - https://openclassrooms.com/fr/courses/1056721-des-applications-ultra-rapides-avec-node-js/1057503-le-framework-express-js
 - 
 
