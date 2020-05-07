@@ -1,6 +1,6 @@
 # Choix Technologiques
 
-## Back-End : NodeJS
+## Back-End : NodeJS [R4]
 Nous avons choisi d’utiliser Node.Js comme language principal pour notre projet avec comme infrastructure Express.
 Notre choix c’est porté sur différents points positifs :
 1. Node.js est relativement nouveau. Il fournit donc un large choix de nouveaux plugins qui sont conçus selon l’approche architecturale moderne.
@@ -35,7 +35,7 @@ Pour la Gestion des bases de données, nous avons choisi d’utiliser MySQL, voi
 ***
 
 
-## Front-End : Vue
+## Front-End : Vue [R3]
 Pour la partie front-end de notre application, nous avons décidé de nous tourner vers Vue qui nous semble le plus adapté pour diverses raisons que nous allons détailler ci-dessous. Ce choix technologique s’est fait principalement entre 2 possibilités parmi tant d’autres qui se présentaient à nous, c’est-à-dire entre Vue et Angular.
 
 ### Popularité
