@@ -10,10 +10,7 @@ Limiter la validité de ce token à 12h pour les rôles de secrétaires et de di
 
 
 
-Pour limiter les mauvaises manipulation de la base de données, celle-ci disposera de groupe d'utilisateur ayant des droits spécifiques selon les tables.
-- Garderie : READ sur eleves et WRITE sur garderie
-- Secrétariat : READ et WRITE sur eleves
-- Direction : READ et WRITE sur toutes les tables exceptées la table utilisateurs
+Pour limiter les mauvaises manipulation de la base de données, lors de l'utilisation d'une fonction de l'API, celle-ci vérifiera que la personne qui essaie de l'utiliser dispose des droits nécessaires via le token.
 
 De plus des logs de la base de données seront sauvegardés. La base de donnée sera sauvegardée tous les soirs et sera récupérable durant une semaine.
 
