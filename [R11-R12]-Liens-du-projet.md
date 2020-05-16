@@ -1,7 +1,6 @@
 # Organisation de l'équipe
 
 ## Liens d'accès aux tableaux d'équipe sur Trello [R11]
-Tableau reprenant les tâches de chacun : [Tableau des tâches](https://trello.com/b/0hGU1M77) <br>
 Tableau reprenant les UserStories et leur répartition : [Tableau des UserStories](https://trello.com/b/yc16Ksjo)
 
 ## Lien d'accès au Backlog et à la répartition du temps de travail
