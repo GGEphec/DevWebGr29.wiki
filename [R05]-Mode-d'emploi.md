@@ -25,12 +25,12 @@ Afin de voir une autre semaine pour vérifier des données, on peut changer l'ad
 ### L'interface _secrétariat_ 
 Cette interface permet aux personnes du secrétarait de rapidement voir tous les élèves de l'école. Ceux-ci sont triés par ordre alphabétique. Afin de pouvoir modifier les données spécifiques à un élève, l'utilisateur peut cliquer sur le bouton détail en bout de ligne. Une fois le bouton _Détail_ pressé, l'interface élève va s'ouvrir avec les données propre à cet élève et ses parents.
 Afin d'accentuer la ligne à laquelle on se trouve dans le tableau, celle-ci est mise en légère surbrillance.
-En dessous de ce tableau récapitulatif, se trouve un bouton permettant d'ajouter un élève. Lorsque celui-ci est pressé, on se retrouve sur une interface élève vide.
+En dessous de ce tableau récapitulatif, se trouve un bouton _Nouvel élève_ permettant d'ajouter un élève. Lorsque celui-ci est pressé, on se retrouve sur une interface élève vide.
 
 ### L'interface _élève_
 Cette interface permet au secrétraire de voir toutes les données d'un élève. Cela comprend son nom, son prénom, sa date de naissance, sa nationalité, sa classe. Et également les données de ses deux parents, à savoir, leur nom, prénom, adresse, téléphonne, GSM et email.
-Une fois une donnée modifiée, il suffit de cliquer sur le bouton _sauvegarder_ correspondant pour que les données soient sauvegardées dans la base de donnée.
-En cas de nouvel élève, les données sont vides mis à part la nationalité qui est pré-remplie à "BELGIUM" mais modifiable. A nouveau, un appui sur le bouton sauvegardée enregistrera ces données dans la base de donnée.
+Une fois une donnée modifiée, il suffit de cliquer sur le bouton _Enregistrer_ correspondant pour que les données soient sauvegardées dans la base de donnée.
+En cas de nouvel élève, les données sont vides mis à part la nationalité qui est pré-remplie à "BELGIUM" mais modifiable. A nouveau, un appui sur le bouton _Enregistrer_ enregistrera ces données dans la base de donnée.
 
 Tout en bas de cette interface, se trouve un bouton _Retour_ pour revenir au tableau contenant tous les élèves.
 
