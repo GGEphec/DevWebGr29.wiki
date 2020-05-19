@@ -15,7 +15,7 @@ Ensuite, nous avons les différentes tables permettant de stocker les élèves, 
    - Le _prenomParent_ qui permet de savoir l'identité du parent
    - L'_adresse_ qui permet de savoir où envoyer les couriers
    - Le _telephonne_ qui permet de contacter le domicile du parent
-   - Le _GSM_ qui permet de contacter le télphonne portable du parent
+   - Le _GSM_ qui permet de contacter le téléphonne portable du parent
    - L'_email_ qui permet d'envoyer des e-mails au parent
 * La table _classes_
    - L'_idClasse_ qui permet d'identifier la classe sur base de son id et de faire une clé étrangère
