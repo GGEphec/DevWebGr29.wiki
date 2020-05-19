@@ -16,5 +16,5 @@ Pour limiter les mauvaises manipulations de la base de données, lors de l'utili
 
 De plus, des logs de la base de données seront sauvegardés. La base de données sera sauvegardée tous les soirs et sera récupérable durant une semaine.
 
-Afin d'éviter des SQL injections, nous limiterons et validerons les données entrées via des patterns dans le formulaire ainsi qu'une vérification dans l'API avant l'envoi de la requête. 
+Afin d'éviter des injections SQL, nous limiterons et validerons les données entrées via des patterns dans le formulaire ainsi qu'une vérification dans l'API avant l'envoi de la requête. 
 
