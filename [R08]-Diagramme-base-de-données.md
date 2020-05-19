@@ -1,3 +1,5 @@
+# Diagramme base de données
+
 Notre base de données est organisée en 5 tables.
 Tout d'abord, nous avons une table _utilisateurs_ qui contient tous les utlisateurs pouvant se connecter à notre application. Dans cette table, nous retrouvons : 
 - L'_idUtilisateur_
@@ -6,7 +8,7 @@ Tout d'abord, nous avons une table _utilisateurs_ qui contient tous les utlisate
 - Le _nomUtilisateur_ qui permet de savoir quel est l'utilisateur qui se connecte
 - Le _prenomUtilisateur_ qui permet de savoir quel est l'utilisateur qui se connecte
 - Le _role_ qui permet de savoir quel est le rôle de la personne dans l'organisation de l'école
-- Les _droits_ qui permet de savoir quels sont les droits que cette personne a
+- Les _droits_ qui permet de savoir quels sont les droits dont cette personne dispose
 
 Ensuite, nous avons les différentes tables permettant de stocker les élèves, leur classes, leur parents et les entrées dans la garderie.
 * La table _parents_
