@@ -7,19 +7,17 @@
 - http://expressjs.com/en/guide/using-template-engines.html
 - https://cours.brosseau.ovh/tp/vuejs/tp2.html
 - https://expressjs.com/fr/guide/using-middleware.html
-- 
+
 ## NodeJS – Https Server
 - https://nodejs.org/en/knowledge/HTTP/servers/how-to-create-a-HTTPS-server/
 ## NodeJS – Insert data in DB
 - https://bytutorial.com/blogs/vuejs/how-to-create-auto-complete-textbox-in-vuejs
 ## NodeJs – Error Messages
 - https://www.w3schools.com/tags/ref_httpmessages.asp
-- 
 
 ## MySQL
 - https://www.w3schools.com/sql/func_mysql_date_format.asp
 - https://docs.phpmyadmin.net/fr/latest/privileges.html
-- 
 
 ## Pug
 - https://blog.ippon.fr/2018/07/03/introduction-a-pug/
@@ -29,8 +27,7 @@
 - https://teamtreehouse.com/library/creating-a-registration-form-with-pug-jade-2
 - https://www.w3schools.com/howto/howto_css_switch.asp
 - https://usefulangle.com/post/187/nodejs-get-date-time
-- https://developer.mozilla.org/fr/docs/Web/HTML/Element/Input/date
-- 
+- https://developer.mozilla.org/fr/docs/Web/HTML/Element/Input/date 
 
 ## Express
 - https://expressjs.com/en/starter/generator.html#previous-hello-world-next-basic-routing
@@ -39,16 +36,18 @@
 - https://expressjs.com/fr/guide/using-middleware.html
 - https://expressjs.com/fr/4x/api.html#res.redirect
 - https://openclassrooms.com/fr/courses/1056721-des-applications-ultra-rapides-avec-node-js/1057503-le-framework-express-js
-- 
 
 
+## Token
+- https://openclassrooms.com/fr/courses/5614116-go-full-stack-with-node-js-express-and-mongodb/5656296-create-authentication-tokens
+- https://www.youtube.com/watch?v=mbsmsi7l3r4
+- https://openclassrooms.com/fr/courses/6390246-passez-au-full-stack-avec-node-js-express-et-mongodb/6466605-configurez-le-middleware-dauthentification
 
 ## Pages de login en vue.js
 - https://blog.jscrambler.com/vue-js-authentication-system-with-node-js-backend/
 - https://codeshack.io/basic-login-system-nodejs-express-mysql/
 - https://www.digitalocean.com/community/tutorials/build-and-understand-a-simple-nodejs-website-with-user-authentication?fbclid=IwAR2txpumXkQGKFnEKzmD2wrZZbmp9FLAEG9oinrTWeWF_bJXZtmZjCH6toE
-- 
 
 ## Autres
 - https://thisdavej.com/copy-table-in-excel-and-paste-as-a-markdown-table/
-- 
+
