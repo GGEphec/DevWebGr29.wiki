@@ -20,7 +20,7 @@ Pour finir, je dirais que ce projet nous a demandé beaucoup d'effort et d'impli
 
 # Gaëtan Gortz - HE201732
 
-blabla
+Personnellement, j'ai trouvé ce projet assez interessant. Tout d'abord car nous étions libre de choisir notre projet de A à Z. Cela est une bonne préparation en vue du projet d'intégration de l'année prochaine. Cependant cela nous a également obligé à suivre de nombreuse formations et cela nécessitait beaucoup de 
 
 
 # Conclusion globale
