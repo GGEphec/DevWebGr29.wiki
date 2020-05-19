@@ -14,3 +14,13 @@ blabla
 blabla
 
 
+# Conclusion globale
+
+blabla
+
+
+# Points d'amélioration
+
+blabla
+
+
