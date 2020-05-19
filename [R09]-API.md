@@ -43,7 +43,7 @@ Ces champs étant les suivants : <br>
 - un champ permettant d'entrer le numéro de GSM
 - un champ permettant d'entrer l'adresse email
 
-Une fois le POST effectué correctement, un status _200_ rafraichi les données ce qui permet d'avoir celle-ci à jour dans la base de donnée.
+Une fois le POST effectué correctement, un status _200_ rafraichit les données ce qui permet d'avoir celle-ci à jour dans la base de donnée.
 
 ### Modification/Création d'élèves
 Pour effectuer une modification des données d'un élève existant ou ajouter un élève dans la base de donnée, il faut passer par l'intermédiaire d'un formulaire à insérer sur la page servant à envoyer les informations de modification ou de création.
@@ -62,26 +62,7 @@ Ces champs étant les suivants : <br>
 - un champ permettant d'entrer l'id de la classe
 - un champ permettant d'entrer l'année dans laquelle se trouve l'élève
 
-Une fois le POST effectué correctement, un status _200_ rafraichi les données ce qui permet d'avoir celle-ci à jour dans la base de donnée.
-
-### Modification/Création d'élèves
-Pour effectuer une modification des données d'un élève existant ou ajouter un élève dans la base de donnée, il faut passer par l'intermédiaire d'un formulaire à insérer sur la page servant à envoyer les informations de modification ou de création.
-Pour ce faire il faut créer un formulaire ayant au minimum les paramètres suivants : <br>
-`form(method='POST' action='api/v1/eleves' ...)`<br>
-
-Ce formulaire doit également contenir des champs spécifiques permettant d'entrer les valeurs nécessaire à l'exécution du _POST_. <br>
-Ces champs étant les suivants : <br>
-- un champ permettant d'entrer l'id de l'élève
-- un champ permettant d'entrer l'id du parent 1 de l'élève
-- un champ permettant d'entrer l'id du parent 2 de l'élève
-- un champ permettant d'entrer le nom
-- un champ permettant d'entrer le prénom
-- un champ permettant d'entrer la date de naissance
-- un champ permettant d'entrer la nationalité
-- un champ permettant d'entrer l'id de la classe
-- un champ permettant d'entrer l'année dans laquelle se trouve l'élève
-
-Une fois le POST effectué correctement, un status _200_ rafraichi les données ce qui permet d'avoir celle-ci à jour dans la base de donnée.
+Une fois le POST effectué correctement, un status _200_ rafraichit les données ce qui permet d'avoir celle-ci à jour dans la base de donnée.
 
 ### Accès au tableau avec les arrivées et les départs de la garderie
 Pour accéder au tableau reprenant les arrivées et départs de la garderie en fonction d'une semaine spécifiquement désignée, il faut compléter l'adresse URL de la racine de l'API avec _/garderie_ suivi de 2 paramètres reprenant la date début et la date de fin d'une préiode.<br>
@@ -102,4 +83,4 @@ Ces champs étant les suivants : <br>
 - un champ permettant d'entrer le nom
 - un champ permettant d'entrer la valeur d'arrivée ou de départ
 
-Une fois le POST effectué correctement, un status _200_ rafraichi les données ce qui permet d'avoir celle-ci à jour dans la base de donnée.
+Une fois le POST effectué correctement, un status _200_ rafraichit les données ce qui permet d'avoir celle-ci à jour dans la base de donnée.
