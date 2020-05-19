@@ -21,7 +21,19 @@ Ensuite, nous avons les différentes tables permettant de stocker les élèves, 
    - L'_idClasse_ qui permet d'identifier la classe sur base de son id et de faire une clé étrangère
    - L'_annee_ qui permet de représenter textuellement l'année dans laquelle un élève se trouve
 * La table _eleves_
-
-
-*La table _garderie_
+   - L'_idEleve_ qui permet d'identifier l'élève et sert dans une clé étrangère
+   - Le _nomEleve_ qui permet de savoir l'identité de l'élève
+   - Le _prenomEleve_ qui permet de savoir l'identité de l'élève
+   - La _naissance_ qui permet de savoir la date de naissance de l'élève
+   - La _nationalite_ qui permet de savoir la nationalité de l'élève, par défaut cette valeur est "BELGIUM"
+   - L'_idClasse_ qui permet de savoir dans quelle classe l'élève est via la clé étrangère
+   - Le _parent1Id_ qui permet de savoir le premier parent de l'élève via la clé étrangère
+   - Le _parent2Id_ qui permet de savoir le premier parent de l'élève via la clé étrangère 
+* La table _garderie_
+   - L'_idGarderie_ qui permet d'avoir un id unique pour chaque entrée
+   - L'_idEleve_ qui permet de savoir quel est l'élève qui est arrivé / parti de la garderie 
+   - Le _jour_ qui permet de savoir quand l'élève est arrivé / parti de la garderie
+   - La _dateoutin_ qui permet de savoir quand l'élève est arrivé / parti de la garderie
+   - L'_heure_ qui permet de savoir quand l'élève est arrivé / partit de la garderie
+   - L'_outin_ qui permet de savoir si l'élève est parti ou arrivé de la garderie
 ![Schéma](https://user-images.githubusercontent.com/50208294/82346056-49f4b580-99f6-11ea-91a2-b8fc19db7f65.PNG)
