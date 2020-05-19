@@ -16,6 +16,6 @@ Afin de s'assurer que tout le monde suivait le ryhtme et avancait bien, nous fai
 
 |           | Back-end | Front-end | Apprentissage personnel |
 |-----------|----------|-----------|-------------------------|
-| Gaël      |    h     |     h     |     h                   |
-| Nathan    |    h     |     h     |     h                   |
-| Gaëtan    |    h     |     h     |     h                   |
+| Gaël      |    18h00     |     05h30     |     04h30                   |
+| Nathan    |    19h00     |     06h00     |     26h00                   |
+| Gaëtan    |    21h30     |     06h30     |     23h00                   |
