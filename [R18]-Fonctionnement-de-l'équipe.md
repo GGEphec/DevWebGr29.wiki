@@ -14,8 +14,8 @@ Lorsque nous avons du travailler sur notre API, la sécurité et les tests, nous
 Afin de s'assurer que tout le monde suivait le ryhtme et avancait bien, nous faisions une réunion la veille du jour de coaching pour voir quels étaient les points que nous allions aborder lors de celui-ci. Une seconde réunion était généralement planifiée le week-end avec ou sans le client afin de soit lui présenter un état d'avancement soit pour que nous échangions sur nos problèmes respectifs en vue de les solutionner.
 
 
-|           | Back-end | Front-end | Apprentissage personnel |
-|-----------|----------|-----------|-------------------------|
-| Gaël      |    18h00     |     05h30     |     04h30                   |
-| Nathan    |    19h00     |     06h00     |     26h00                   |
-| Gaëtan    |    21h30     |     06h30     |     23h00                   |
+|           | Back-end | Front-end | Apprentissage personnel | Rapports, wiki, ... |
+|-----------|----------|-----------|-------------------------|---------------------|
+| Gaël      |    18h00 |     05h30 |     04h30               | 01h00               |
+| Nathan    |    19h00 |     06h00 |     06h00               | 20h00               |
+| Gaëtan    |    21h30 |     06h30 |     03h00               | 20h00               |
