@@ -8,7 +8,7 @@ En tant qu'utilisateur, une fois connecté, je souhaite être redirigé vers ma 
 
 | Role | Droit | Page de travail |
 |:------:|:-------:|:-----------------:|
-| Directeur | 1 | Secretariat |
+| Directeur | 1 | Secrétariat |
 | Secrétaire | 2 | Secrétariat|
 | Garderie | 3 | Garderie |
 
