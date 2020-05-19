@@ -20,7 +20,7 @@ Pour finir, je dirais que ce projet nous a demandé beaucoup d'effort et d'impli
 
 # Gaëtan Gortz - HE201732
 
-Personnellement, j'ai trouvé ce projet assez intéressant. Tout d'abord car nous étions libre de choisir notre projet de A à Z. Cela est une bonne préparation en vue du projet d'intégration de l'année prochaine. Cependant cela nous a également obligé à suivre de nombreuse formations, recherché des informations sur chacunes des possibilités. Une fois ce long travail, nous avons pu passer à ma partie préférée, le codage. Au cours des différents coaching, je pouvais voir le travail avancé, bien que nous étions souvent remis à l'ordre quand aux autres aspects du projet (Trello, Users Stories, ...). Ces remontrances m'ont permis de me rendre compte qu'il y avait autre chose à côté du code.
+Personnellement, j'ai trouvé ce projet assez intéressant. Tout d'abord car nous étions libre de choisir notre projet de A à Z. Cela est une bonne préparation en vue du projet d'intégration de l'année prochaine. Cependant cela nous a également obligé à suivre de nombreuse formations, recherché des informations sur chacunes des possibilités. Une fois ce long travail effectué, nous avons pu passer à ma partie préférée, le codage. Au cours des différents coaching, je pouvais voir le travail avancé, bien que nous étions souvent remis à l'ordre quand aux autres aspects du projet (Trello, Users Stories, ...). Ces remontrances m'ont permis de me rendre compte qu'il y avait autre chose à côté du code.
 
 Ce projet étant basé sur une demande évoquée 'en blague' lors d'un repas, m'avait bien tenté et j'estime que ce que nous avons réalisé est une bonne base pour fournir un travail fini d'ici quelques semaines (mois) après les examens. 
 
