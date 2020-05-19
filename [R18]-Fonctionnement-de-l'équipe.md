@@ -11,7 +11,7 @@ Dans un second temps, afin de développer l'application plus rapidement, nous no
 
 Lorsque nous avons du travailler sur notre API, la sécurité et les tests, nous avons fait cela ensemble pour bien distinguer les liens entre les parties.
 
-Afin de s'assurer que tout le monde suivait le ryhtme et avancait bien, nous faisions une réunion la veille du jour de coaching pour voir quelles étaient les points que nous allions aborder lors de celui-ci. Une seconde réunion était généralement planifiée le week-end avec ou sans le client afin de soit lui présenter un état d'avancement soit pour que nous échangions sur nos problèmes respectifs en vue de les solutionner.
+Afin de s'assurer que tout le monde suivait le ryhtme et avancait bien, nous faisions une réunion la veille du jour de coaching pour voir quels étaient les points que nous allions aborder lors de celui-ci. Une seconde réunion était généralement planifiée le week-end avec ou sans le client afin de soit lui présenter un état d'avancement soit pour que nous échangions sur nos problèmes respectifs en vue de les solutionner.
 
 
 |           | Back-end | Front-end | Apprentissage personnel |
