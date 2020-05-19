@@ -18,7 +18,7 @@ Lorsque l'on fait appel à cette branche de l'API, on reçoit une liste de donn�
 
 ### Accès aux élèves avec l'id de l'élève
 Pour accéder aux données d'un élève en fonction de son id, il faut compléter l'adresse URL de la racine de l'API avec _/eleves_ suivi d'un paramètre reprenant son id.<br>
-Exemple de requête: <br>`http://localhost:3000/api/v1/eleves?id=6<br>`
+Exemple de requête: <br>`http://localhost:3000/api/v1/eleves?id=6`
 
 Lorsque l'on effectue cet appel à l'API, on reçoit un ensemble de données au format JSON reprenant les informations connue pour le parent désigné. Ces données sont les suivantes, id de l'élève, nom, prénom, date de naissance, nationalité, id de classe, année dans laquelle ils sont et ids de leurs parents.
 
