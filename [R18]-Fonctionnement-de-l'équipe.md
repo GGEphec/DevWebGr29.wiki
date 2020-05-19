@@ -1,17 +1,19 @@
-Dans un premier temps, nous avons surtout travailler ensemble pour tout ce qui a été de définir les bases du projet.
-Nous avons rencontré notre client et nous avons écris ensemble les users stories.
+# Fonctionnement de l'équipe
 
-Nous avons ensuite créé le projet et la repository git ensemble.
+Dans un premier temps, nous avons surtout travaillé ensemble pour tout ce qui concernait la définition des bases du projet.
+Nous avons rencontré notre client et nous avons écrit ensemble les users stories.
+
+Nous avons ensuite ensemble créé le projet et la repository git.
 
 
-Dans un second temps, afin de développer l'application plus rapidement, nous nous sommes répartis le travail. Chacun devait faire une partie du code correspondant à une des interfaces demandées.
+Dans un second temps, afin de développer l'application plus rapidement, nous nous sommes réparti le travail. Chacun devait faire une partie du code correspondant à une des interfaces demandées. Afin d'éviter d'entrer en concurrence avec le code des autres, nous avons travaillé sur des branches séparées.
 - Gaël s'est occupé de l'interface 'login' et de la redirection des pages.
 - Nathan s'est occupé de l'interface 'garderie'.
 - Gaëtan s'est occupé de l'interface 'secrétariat' / 'direction' ainsi que de la base de données.
 
-Lorsque nous avons du travailler sur notre API, la sécurité et les tests, nous avons fait cela ensemble pour bien distinguer les liens entre les parties.
+Lorsque nous avons dû travailler sur notre API, la sécurité et les tests, nous avons fait cela ensemble pour bien distinguer les liens entre les parties.
 
-Afin de s'assurer que tout le monde suivait le ryhtme et avancait bien, nous faisions une réunion la veille du jour de coaching pour voir quels étaient les points que nous allions aborder lors de celui-ci. Une seconde réunion était généralement planifiée le week-end avec ou sans le client afin de soit lui présenter un état d'avancement soit pour que nous échangions sur nos problèmes respectifs en vue de les solutionner.
+Afin de s'assurer que tout le monde suivait le rythme et avançait bien, nous faisions une réunion la veille du jour de coaching pour voir quels étaient les points que nous allions aborder lors de celui-ci. Une seconde réunion était généralement planifiée le week-end avec ou sans le client afin de soit lui présenter un état d'avancement soit pour que nous échangions sur nos problèmes respectifs en vue de les solutionner.
 
 
 |           | Back-end | Front-end | Apprentissage personnel | Rapports, wiki, ... |
