@@ -5,7 +5,7 @@ Nous avons ensuite créé le projet et la repository git ensemble.
 
 
 Dans un second temps, afin de développer l'application plus rapidement, nous nous sommes répartis le travail. Chacun devait faire une partie du code correspondant à une des interfaces demandées.
-- Gaël s'est occupé du 'login' et de la redirection des pages.
+- Gaël s'est occupé de l'interface 'login' et de la redirection des pages.
 - Nathan s'est occupé de l'interface 'garderie'.
 - Gaëtan s'est occupé de l'interface 'secrétariat' / 'direction' ainsi que de la base de données.
 
