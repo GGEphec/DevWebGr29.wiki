@@ -36,6 +36,7 @@ Ensuite, nous avons les différentes tables permettant de stocker les élèves, 
    - La _dateoutin_ qui permet de savoir quand l'élève est arrivé / parti de la garderie
    - L'_heure_ qui permet de savoir quand l'élève est arrivé / partit de la garderie
    - L'_outin_ qui permet de savoir si l'élève est parti ou arrivé de la garderie
+
 ![Schéma](https://user-images.githubusercontent.com/50208294/82354797-9abddb80-9a01-11ea-9cdc-71b0742df8a4.PNG)
 
 Comme on peut le voir sur le schéma, nous utilisons des clés étrangères afin de pouvoir faire le lien entre 
