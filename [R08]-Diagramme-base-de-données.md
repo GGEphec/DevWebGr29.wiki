@@ -28,7 +28,7 @@ Ensuite, nous avons les différentes tables permettant de stocker les élèves, 
    - La _nationalite_ qui permet de savoir la nationalité de l'élève, par défaut cette valeur est "BELGIUM"
    - L'_idClasse_ qui permet de savoir dans quelle classe l'élève est via la clé étrangère
    - Le _parent1Id_ qui permet de savoir le premier parent de l'élève via la clé étrangère
-   - Le _parent2Id_ qui permet de savoir le premier parent de l'élève via la clé étrangère 
+   - Le _parent2Id_ qui permet de savoir le second parent de l'élève via la clé étrangère 
 * La table _garderie_
    - L'_idGarderie_ qui permet d'avoir un id unique pour chaque entrée
    - L'_idEleve_ qui permet de savoir quel est l'élève qui est arrivé / parti de la garderie 
