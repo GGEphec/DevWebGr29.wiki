@@ -1,3 +1,5 @@
+# Mode d'emploi
+
 La première chose à faire lorsque l'on veut utiliser notre programme est de se connecter via la page "login". [http://localhost:3000/login](http://localhost:3000/login)
 
 ## L'interface générale
