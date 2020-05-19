@@ -68,19 +68,19 @@ Une fois le POST effectué correctement, un status _200_ rafraichit les données
 Pour accéder au tableau reprenant les arrivées et les départs de la garderie en fonction d'une semaine spécifiquement désignée, il faut compléter l'adresse URL de la racine de l'API avec _/garderie_ suivi de 2 paramètres reprenant la date début et la date de fin d'une préiode.<br>
 Exemple de requête: <br>`http://localhost:3000/api/v1/garderie?semaine=PremierJourPériode&finSemaine=DernierJourPériode<br>`
 
-Lorsque l'on effectue cet appel à l'API, on reçoit un ensemble de données au format JSON reprenant les arrivées et départ triées par id de garderie croissant et par date croissante. Ces données sont les suivantes: l'id garderie, l'id de l'élève, le nom de l'élève, le prénom de l'élève, l'année, le jour de la semaine, la date, l'heure, la valeur spécifiant une arrivée(In) ou un départ(Out).
+Lorsque l'on effectue cet appel à l'API, on reçoit un ensemble de données au format JSON reprenant les arrivées et les départs triés par id de garderie croissant et par date croissante. Ces données sont les suivantes: l'id garderie, l'id de l'élève, le nom de l'élève, le prénom de l'élève, l'année, le jour de la semaine, la date, l'heure, la valeur spécifiant une arrivée(In) ou un départ(Out).
 
-### Ajout d'une nouvelle entrée ou d'un nouveau départ à la garderie
+### Ajout d'une nouvelle entrée ou d'un nouveau départ de la garderie
 Pour ajouter une nouvelle entrée ou un nouveau départ à la garderie, il faut passer par l'intermédiaire d'un formulaire à insérer sur la page servant à envoyer les informations d'ajout d'arrivée ou de départ à la garderie.
-Pour ce faire il faut créer un formulaire ayant au minimum les paramètres suivants : <br>
+Pour ce faire, il faut créer un formulaire ayant au minimum les paramètres suivants : <br>
 `form(method='POST' action='api/v1/garderie' ...)`<br>
 
-Ce formulaire doit également contenir des champs spécifiques permettant d'entrer les valeurs nécessaire à l'exécution du _POST_. <br>
-Ces champs étant les suivants : <br>
+Ce formulaire doit également contenir des champs spécifiques permettant d'entrer les valeurs nécessaires à l'exécution du _POST_. <br>
+Ces champs sont les suivants : <br>
 - un champ permettant d'entrer l'id de l'élève
 - un champ permettant d'entrer la date
 - un champ permettant d'entrer l'heure
 - un champ permettant d'entrer le nom
 - un champ permettant d'entrer la valeur d'arrivée ou de départ
 
-Une fois le POST effectué correctement, un status _200_ rafraichit les données ce qui permet d'avoir celle-ci à jour dans la base de donnée.
+Une fois le POST effectué correctement, un status _200_ rafraichit les données ce qui permet d'avoir celles-ci à jour dans la base de données.
