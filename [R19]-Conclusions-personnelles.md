@@ -2,7 +2,7 @@
 
 ## Gaël Dieuzeide - HE201589
 
-Durant ce Projet, j'ai appris à utiliser Github plus en profondeur et à travailler sur de nombreux aspects de la programmation autour du code(User Stories, Trello, etc, ...).
+Durant ce projet, j'ai appris à utiliser Github plus en profondeur et à travailler sur de nombreux aspects de la programmation autour du code (User Stories, Trello, etc, ...).
 Le fait que le sujet soit libre m'a laissé une grande liberté et m'a aidé dans la réalisation des différentes missions. <br>
 
 Le confinement ne nous a pas aidé dans la réalisation de notre projet mais il nous aura appris le télé-travail et la répartition des tâches plus assidûment.
