@@ -1,0 +1,1 @@
+Afin de faciliter l'installation, nous créerons une image docker a importé.
