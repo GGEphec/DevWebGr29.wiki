@@ -4,7 +4,13 @@
 
 # Gaël Dieuzeide - HE201589
 
-blabla
+Durant ce Projet, j'ai appris à utiliser Github plus en profondeur et à travailler sur de nombreux aspects de la programmation autour du code(User Stories, Trello,etc...).
+Le fait que le sujet soit libre m'a laissé une grande liberté et m'a aidé dans la réalisation des différentes missions. <br>
+
+Le confinement ne nous a pas aidé dans la réalisation de notre projet mais il nous aura appris le télé-travail et la répartition des tâches plus assidûment.
+J'ai également appris un nouveau language et une nouvelle façon de travailler avec le framework express, l'apprendre par moi-même a été plutôt compliqué malgré tout.<br>
+
+En général, je suis plûtot satisfait de notre projet car nous avons complété les points importants et je pense que ce site peut s'avérer vraiment utile pour notre client.
 
 
 # Nathan De Leener - HE201742
