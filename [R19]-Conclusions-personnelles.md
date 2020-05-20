@@ -1,10 +1,8 @@
-# /!\ ÉCRIVEZ VOTRE CONCLUSION EN NOTEPAD PUIS COPIEZ-COLLEZ LA ICI POUR ÉVITER LES DOUBLONS /!\
+# Conclusion personnelles
 
+## Gaël Dieuzeide - HE201589
 
-
-# Gaël Dieuzeide - HE201589
-
-Durant ce Projet, j'ai appris à utiliser Github plus en profondeur et à travailler sur de nombreux aspects de la programmation autour du code(User Stories, Trello,etc...).
+Durant ce Projet, j'ai appris à utiliser Github plus en profondeur et à travailler sur de nombreux aspects de la programmation autour du code(User Stories, Trello, etc, ...).
 Le fait que le sujet soit libre m'a laissé une grande liberté et m'a aidé dans la réalisation des différentes missions. <br>
 
 Le confinement ne nous a pas aidé dans la réalisation de notre projet mais il nous aura appris le télé-travail et la répartition des tâches plus assidûment.
@@ -13,7 +11,7 @@ J'ai également appris un nouveau language et une nouvelle façon de travailler 
 En général, je suis plûtot satisfait de notre projet car nous avons complété les points importants et je pense que ce site peut s'avérer vraiment utile pour notre client.
 
 
-# Nathan De Leener - HE201742
+## Nathan De Leener - HE201742
 
 Personnellement, j'ai trouvé ce projet très enrichissant et complet à différents niveaux. Tout d'abord, le fait que nous ayons dû mettre sur pied un projet de la réflexion de celui-ci au déploiement du site sur serveur, nous a permis de gagner en autonomie et de nous rendre compte du déroulement concret qu'implique ce genre de démarche.<br>
 Le fait d'avoir pu aborder un projet aussi bien sur la partie contact client que sur la partie réalisation et mise en place de celui-ci est très motivant, et permet de développer diverses connaissances parfois délaissées. 
@@ -24,14 +22,14 @@ Pour finir, je dirais que ce projet nous a demandé beaucoup d'effort et d'impli
 
 
 
-# Gaëtan Gortz - HE201732
+## Gaëtan Gortz - HE201732
 
 Personnellement, j'ai trouvé ce projet assez intéressant. Tout d'abord car nous étions libre de choisir notre projet de A à Z. Cela est une bonne préparation en vue du projet d'intégration de l'année prochaine. Cependant cela nous a également obligé à suivre de nombreuses formations, à rechercher des informations sur chacune des possibilités. Une fois ce long travail effectué, nous avons pu passer à ma partie préférée, le codage. Au cours des différents coachings, je pouvais voir le travail avancer, bien que nous étions souvent remis à l'ordre quant aux autres aspects du projet (Trello, Users Stories, ...). Ces remontrances m'ont permis de me rendre compte qu'il y avait autre chose à côté du code.
 
 Ce projet étant basé sur une demande évoquée 'en blague' lors d'un repas, m'avait bien tenté et j'estime que ce que nous avons réalisé est une bonne base pour fournir un travail fini d'ici quelques semaines (mois) après les examens. 
 
 
-# Conclusion globale
+## Conclusion globale
 
 Pour conclure en temps qu'équipe, ce projet nous a fait développer nos connaissances en gestion de projet, notamment par les différents aspects organisationnels qu'un travail en groupe d'une certaine ampleur implique. Comme par exemple la gestion et la mise à jour régulière d'un Trello pour la répartition des tâches, l'utilisation d'un repository Git pour travailler sur les différentes versions et branches du code simultanément, etc, ...
 
