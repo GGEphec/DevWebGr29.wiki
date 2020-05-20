@@ -29,7 +29,7 @@ Le temps dans la colonne "Apprentissage personnel" peut sembler peu, mais nous n
 Comme nous l'avons mentionné précédemment, nous avons travaillé en équipe sur le code au moyen d'un repository Git. Celui-ci a été subdiviser en différentes branches afin que nous puissions nous partager le travail plus aisément.
 
 Nous avons donc commencé par créer le repository avec une branche _MASTER_ sur laquelle nous avons ajouter les fichiers de base nécessaire à la réalisation du projet (structure de fichier pour le code, documentation, documents reprenant les liens de recherche, etc, ...).<br>
-Ensuite, nous avons créer 2 branches nommées respectivement _API_ et _login_ sur lesquelles nous avons travailler pendant un certains temps sur les bases du code. Gaël travaillait sur la branche _login_ tandis que Gaëtan et Nathan travaillaient sur la branche _API_ en pair programming.<br>
+Ensuite, nous avons créé 2 branches nommées respectivement _API_ et _login_ sur lesquelles nous avons travaillé pendant un certains temps sur les bases du code. Gaël travaillait sur la branche _login_ tandis que Gaëtan et Nathan travaillaient sur la branche _API_ en pair programming.<br>
 En approchant de la fin du projet, nous avons créé 2 nouvelles branches, _Token_ et _Garderie_. Cela nous a permis de travailler chacun sur des fonctionnalités spécifiques sans interférer avec les modifications des autres membres du groupe.
 
 Bien entendu, chaque fois qu'une étape importante de développement était terminée nous faisions un _merge_ des différentes branches afin que tout le monde puisse composer avec les dernières modification apportées.
