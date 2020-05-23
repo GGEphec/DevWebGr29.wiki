@@ -23,7 +23,7 @@ Lors du workshop sur Node.js, le framework Express.js a été mis en valeur pour
 
 ## Back-End : Base de données [R7]
 Nous avons donc décidé de l’utiliser pour ce projet.
-Pour la Gestion de la base de données, nous avons choisi d’utiliser MySQL ;en  voici 10 raisons :
+Pour la Gestion de la base de données, nous avons choisi d’utiliser MySQL ;en  voici quelques raisons :
 1. Evolutivité et diversité d’emploi
 2. Performances élevées
 3. Haute fiabilité et facilité d’accès
@@ -32,8 +32,7 @@ Pour la Gestion de la base de données, nous avons choisi d’utiliser MySQL ;en
 6. Bonne Sécurité des bases de données
 7. Application compréhensible
 8. Facilité de Gestion
-9. Liberté de l’Open Source 
-10. Adapté à notre projet, fonctionne bien avec le node.js
+9. Adapté à notre projet, fonctionne bien avec le node.js
 
 
 ***
