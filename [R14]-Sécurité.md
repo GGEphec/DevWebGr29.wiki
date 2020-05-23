@@ -46,5 +46,5 @@ Version Postman test<br>
 - 7.24.0
 
 # Sécurité de la base de données
-Pour améliorer la sécurité de notre base de données, nous avons créer un utilisateur avec un mot de passe spécifique qui n'accepte que les requêtes du _Docker_ de l'application. Et celui-ci n'a comme seules permissions que le _SELECT_, le _INSERT_ et le _UPDATE_.<br>
+Pour améliorer la sécurité de notre base de données, nous avons créé un utilisateur avec un mot de passe spécifique qui n'accepte que les requêtes du _Docker_ de l'application. Et celui-ci n'a comme seules permissions que le _SELECT_, le _INSERT_ et le _UPDATE_.<br>
 Ainsi nous évitons qu'un utilisateur ne fasse de mauvaise manipulations sur la base de données.
