@@ -16,7 +16,7 @@ Première présentation des visuels de l'application et des fonctionnalités dé
 - Garderie : Affichage des départs et arrivées précédentes et possibilité d'ajouter une entrée via un formulaire de texte.
 - Secrétariat : Affichage de la liste de tous les élèves et possibilitée de modifier les données d'un élève.
 ### Retour du client :
-Le client souhaite avoir des champs pré-remplis sur la page _Garderie_ pour introduire l'heure, la date et souhaite pouvoir entrer le nom/prénom de l'élève de manière simplifiée.
+Le client souhaite avoir des champs pré-remplis sur la page _Garderie_ pour introduire l'heure, la date et souhaite pouvoir entrer le nom/prénom de l'élève de manière simplifiée. Dans la page _Secrétariat_ le bouton détail ne pose pas de problème pour l'utilisation que le client veut en faire.
 
 ## Samedi 2 mai 2020
 ### Présentation faite au client :
