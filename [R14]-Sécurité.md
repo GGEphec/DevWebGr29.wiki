@@ -18,3 +18,30 @@ De plus, des logs de la base de données seront sauvegardés. La base de donnée
 
 Afin d'éviter des injections SQL, nous limiterons et validerons les données entrées via des patterns dans le formulaire ainsi qu'une vérification dans l'API avant l'envoi de la requête. 
 
+# Version des logiciels et modules utilisés
+
+Version webstorm utilisée pour le dévelloppement
+	2020.1
+	
+Version NodeJS
+	v12.16.1
+	
+Version MySQL
+	Ver 14.14 Distrib 5.7.29
+
+Version module NodeJS
+    * cookie-parser: ~1.4.4,
+    * debug: ~2.6.9,
+    * express: ~4.16.1,
+    * express-session: ^1.17.0,
+    * http-errors: ~1.6.3,
+    * jsdom: ^16.2.1,
+    * login: ^0.8.0,
+    * morgan: ~1.9.1,
+    * mysql: ^2.18.1,
+    * pug: 2.0.0-beta11,
+    * vue: ^2.6.11
+	
+Version Postman test
+	7.24.0
+
