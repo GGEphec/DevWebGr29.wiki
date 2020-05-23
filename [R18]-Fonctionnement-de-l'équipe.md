@@ -33,3 +33,5 @@ Ensuite, nous avons créé 2 branches nommées respectivement _API_ et _login_ s
 En approchant de la fin du projet, nous avons créé 2 nouvelles branches, _Token_ et _Garderie_. Cela nous a permis de travailler chacun sur des fonctionnalités spécifiques sans interférer avec les modifications des autres membres du groupe.
 
 Bien entendu, chaque fois qu'une étape importante de développement était terminée nous faisions un _merge_ des différentes branches afin que tout le monde puisse composer avec les dernières modification apportées.
+
+![download 2)](https://user-images.githubusercontent.com/50208294/82726309-7ef95480-9ce3-11ea-8151-e391c5432ab8.png)
