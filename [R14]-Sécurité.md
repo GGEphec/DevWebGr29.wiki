@@ -29,7 +29,7 @@ Version NodeJS
 Version MySQL
 	Ver 14.14 Distrib 5.7.29
 
-Version module NodeJS
+Version module NodeJS<br>
     - cookie-parser: ~1.4.4,
     - debug: ~2.6.9,
     - express: ~4.16.1,
