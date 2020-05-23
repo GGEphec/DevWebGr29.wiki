@@ -21,13 +21,13 @@ Afin d'éviter des injections SQL, nous limiterons et validerons les données en
 # Version des logiciels et modules utilisés
 
 Version webstorm utilisée pour le dévelloppement<br>
-	2020.1
+- 2020.1
 	
 Version NodeJS<br>
-	v12.16.1
+- v12.16.1
 	
 Version MySQL<br>
-	Ver 14.14 Distrib 5.7.29
+- Ver 14.14 Distrib 5.7.29
 
 Version module NodeJS<br>
 - cookie-parser: ~1.4.4,
@@ -43,5 +43,5 @@ Version module NodeJS<br>
 - vue: ^2.6.11
 	
 Version Postman test<br>
-	7.24.0
+- 7.24.0
 
