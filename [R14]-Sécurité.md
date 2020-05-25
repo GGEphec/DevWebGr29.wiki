@@ -20,13 +20,13 @@ Afin d'éviter des injections SQL, nous limiterons et validerons les données en
 
 # Token
  
-Pour approfondir la sécurité et le routing de notre site, nous avons dû limiter l'accès aux pages garderie et sécretariat seulement pour les utilisateurs ayant accès à ces pages. Dans ce but, nous avons décidé d'implémenter un système de token.
+Pour approfondir la sécurité et le routing de notre site, nous avons dû limiter l'accès aux pages garderie et secrétariat seulement pour les utilisateurs ayant accès à ces pages. Dans ce but, nous avons décidé d'implémenter un système de token.
 
 A chaque nouvelle connexion, l'utilisateur introduit son nom d'utilisateur et son mot de passe, si ils sont corrects, il gagne l'accès à la page dédiée à cet utilisateur. pour ne pas que l'utilisateur aie accès à toutes les pages disponibles, la personne connectée se voit attribuer un token,un message cryptée, contenant son nom d'utilisateur.
 
 A chaque appel de page, nous vérifions que les droits sont respectés et si la personne n'a pas accès à la page qu'elle souhait accéder, elle est déconnectée et renvoyée à la page de login.
 
-Pour les tokens, nous avons utilisés JWT(JSON web token), et les token sont placés dans une base de données mySql puis supprimés à chaque fin d'utilisation. La vérification de ses token se fait via le middleware, une fonction appelée dès que l'on charge une page.
+Pour les tokens, nous avons utilisés JWT(JSON web token), et les tokens sont placés dans une base de données mySql puis supprimés à chaque fin d'utilisation. La vérification de ses token se fait via le middleware, une fonction appelée dès que l'on charge une page.
 
 # Version des logiciels et modules utilisés
 
