@@ -18,9 +18,9 @@ Afin de s'assurer que tout le monde suivait le rythme et avançait bien, nous fa
 
 |           | Back-end | Front-end | Apprentissage personnel | Rapports, wiki, ... |
 |-----------|:--------:|:---------:|:-----------------------:|:-------------------:|
-| Gaël      |    18h00 |     05h30 |     04h30               | 01h00               |
-| Nathan    |    19h00 |     06h00 |     06h00               | 20h00               |
-| Gaëtan    |    21h30 |     06h30 |     03h00               | 20h00               |
+| Gaël      |    20h00 |     06h30 |     05h30               | 02h00               |
+| Nathan    |    23h00 |     07h00 |     07h00               | 21h00               |
+| Gaëtan    |    23h30 |     07h30 |     04h00               | 21h00               |
 
 Le temps dans la colonne "Apprentissage personnel" peut sembler peu, mais nous n'avons pas fait de distinction, lorsque nous développions, entre l'implémentation et les recherches ponctuelles. Ce temps regroupe surtout les recherches, documentations préalables à une session d'implémentation.
 
