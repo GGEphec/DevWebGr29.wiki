@@ -18,6 +18,9 @@
 ## MySQL
 - https://www.w3schools.com/sql/func_mysql_date_format.asp
 - https://docs.phpmyadmin.net/fr/latest/privileges.html
+- https://medium.com/@jtearl188/preventing-sql-injection-on-node-js-cc8773fa265c
+- https://www.w3schools.com/nodejs/nodejs_mysql_where.asp
+- https://www.technicalkeeda.com/nodejs-tutorials/how-to-prevent-sql-injection-in-nodejs
 
 ## Pug
 - https://blog.ippon.fr/2018/07/03/introduction-a-pug/
