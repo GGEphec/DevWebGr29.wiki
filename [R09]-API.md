@@ -13,13 +13,15 @@ Si une erreur 404 venait à apparaitre lors de l'accès à une ressource, il fau
 ### Login
 
 Pour se connecter et avoir accès aux différentes pages de notre site, l'utilisateur doit rentrer son mot de passe et son nom d'utilisateur.
+<br>
+Exemple de requête: <br> `http://localhost:3000/api/v1/login?username=dir01&password=dir01 `
 
-L'adresse complète est la suivante : <br> `http://localhost:3000/api/v1/login?
+Lorsque l'on fait appel à cette branche de l'API, on reçoit une liste de données au format JSON reprenant l'ensemble des informations de l'utilisateur connectés. C'est-à-dire leur id, login,mot de passe, nom , prénom, roles et l'ID des droits.
 
 
 ### Accès aux élèves
 Pour accéder à la liste de l'ensemble des élèves, il faut compléter l'adresse URL de la racine de l'API avec _/eleves_.<br>
-L'adresse complète est la suivante : <br> `http://localhost:3000/api/v1/eleves?username=''
+L'adresse complète est la suivante : <br> `http://localhost:3000/api/v1/eleves? `
 
 Lorsque l'on fait appel à cette branche de l'API, on reçoit une liste de données au format JSON reprenant l'ensemble des élèves avec leurs informations personnels. C'est-à-dire leur id, nom, prénom, date de naissance, nationalité, id de classe, année dans laquelle il est et ids de leurs parents.
 
