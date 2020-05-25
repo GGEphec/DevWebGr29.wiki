@@ -22,10 +22,17 @@ Lorsque l'on fait appel à cette branche de l'API, on reçoit une liste de donn�
 
 A chaque appel d'une page, la fonction middleware vérifie si l'utilisateur a les droits d'accès pour celle-ci via un token.
 
-Exemple de requête: <br> `http://localhost:3000/api/v1/login?middle? `
+Exemple de requête: <br> `http://localhost:3000/api/v1/middle? `
 
 Lorsque l'on fait appel à cette branche de l'API, on reçoit une liste de données au format JSON contenant le token.
 
+### Token
+
+Lorsque l'on effectue cet appel à cette branche de l'api, on crée un token via le mot de passe et le nom d'utilisateur reçu via JWT(JSON web transfer), puis on rajoute ce token dans notre base de données pour pouvoir l'utiliser jusqu'à sa supression.
+
+Exemple de requête: <br> `http://localhost:3000/api/v1/token?username=dir01&password=dir01 `
+
+Lorsque l'on fait appel à cette branche de l'API, on reçoit une liste de données au format JSON contenant le token non crypté.
 
 ### Accès aux élèves
 Pour accéder à la liste de l'ensemble des élèves, il faut compléter l'adresse URL de la racine de l'API avec _/eleves_.<br>
