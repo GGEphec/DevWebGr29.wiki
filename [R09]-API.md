@@ -10,9 +10,16 @@ La racine URL de notre API est la suivante: <br> `http://localhost:3000/api/v1`
 
 Si une erreur 404 venait à apparaitre lors de l'accès à une ressource, il faut d'abord vérifier que l'adresse URL de la racine est bien correcte. 
 
+### Login
+
+Pour se connecter et avoir accès aux différentes pages de notre site, l'utilisateur doit rentrer son mot de passe et son nom d'utilisateur.
+
+L'adresse complète est la suivante : <br> `http://localhost:3000/api/v1/login?
+
+
 ### Accès aux élèves
 Pour accéder à la liste de l'ensemble des élèves, il faut compléter l'adresse URL de la racine de l'API avec _/eleves_.<br>
-L'adresse complète est la suivante : <br> `http://localhost:3000/api/v1/eleves`
+L'adresse complète est la suivante : <br> `http://localhost:3000/api/v1/eleves?username=''
 
 Lorsque l'on fait appel à cette branche de l'API, on reçoit une liste de données au format JSON reprenant l'ensemble des élèves avec leurs informations personnels. C'est-à-dire leur id, nom, prénom, date de naissance, nationalité, id de classe, année dans laquelle il est et ids de leurs parents.
 
