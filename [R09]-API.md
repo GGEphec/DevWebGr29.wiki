@@ -18,6 +18,14 @@ Exemple de requête: <br> `http://localhost:3000/api/v1/login?username=dir01&pas
 
 Lorsque l'on fait appel à cette branche de l'API, on reçoit une liste de données au format JSON reprenant l'ensemble des informations de l'utilisateur connectés. C'est-à-dire leur id, login,mot de passe, nom , prénom, roles et l'ID des droits.
 
+### Middle
+
+A chaque appel d'une page, la fonction middleware vérifie si l'utilisateur a les droits d'accès pour celle-ci via un token.
+
+Exemple de requête: <br> `http://localhost:3000/api/v1/login?middle? `
+
+Lorsque l'on fait appel à cette branche de l'API, on reçoit une liste de données au format JSON contenant le token.
+
 
 ### Accès aux élèves
 Pour accéder à la liste de l'ensemble des élèves, il faut compléter l'adresse URL de la racine de l'API avec _/eleves_.<br>
