@@ -16,7 +16,7 @@ Pour limiter les mauvaises manipulations de la base de données, lors de l'utili
 
 De plus, des logs de la base de données seront sauvegardés. La base de données sera sauvegardée tous les soirs et sera récupérable durant une semaine.
 
-Afin d'éviter des injections SQL, nous limiterons et validerons les données entrées via des patterns dans le formulaire ainsi qu'une vérification dans l'API avant l'envoi de la requête. 
+Afin d'éviter des injections SQL, nous utilisons des _placeholders_ pour faire nos requêtes SQL. Ce qui empêche l'injection des données SQL via les champs textes.
 
 # Token
  
@@ -58,4 +58,4 @@ Version Postman test<br>
 # Sécurité de la base de données
 Pour améliorer la sécurité de notre base de données, nous avons créé un utilisateur avec un mot de passe spécifique qui n'accepte que les requêtes du _Docker_ de l'application. Et celui-ci n'a comme seules permissions que le _SELECT_, le _INSERT_ et le _UPDATE_.<br>
 Ainsi nous évitons qu'un utilisateur ne fasse de mauvaise manipulations sur la base de données.
-Lorsque notre API fait une requête vers la base de données, la requête utilise des placeholders afin d'éviter les SQL Injections.
+Lorsque notre API fait une requête vers la base de données, la requête utilise des _placeholders_ afin d'éviter les SQL Injections.
