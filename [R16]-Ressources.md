@@ -40,6 +40,9 @@
 - https://expressjs.com/fr/4x/api.html#res.redirect
 - https://openclassrooms.com/fr/courses/1056721-des-applications-ultra-rapides-avec-node-js/1057503-le-framework-express-js
 
+## Postman
+- https://learning.postman.com/docs/postman/scripts/test-examples/
+
 
 ## Token
 - https://openclassrooms.com/fr/courses/5614116-go-full-stack-with-node-js-express-and-mongodb/5656296-create-authentication-tokens
