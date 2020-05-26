@@ -51,6 +51,17 @@
 - https://codeshack.io/basic-login-system-nodejs-express-mysql/
 - https://www.digitalocean.com/community/tutorials/build-and-understand-a-simple-nodejs-website-with-user-authentication?fbclid=IwAR2txpumXkQGKFnEKzmD2wrZZbmp9FLAEG9oinrTWeWF_bJXZtmZjCH6toE
 
+## Cryptage des mots de passe
+- https://www.npmjs.com/package/password-hash
+- https://github.com/nodejs/node-v0.x-archive/issues/5015
+- https://automationrhapsody.com/md5-sha-1-sha-256-sha-512-speed-performance/
+- https://www.thesslstore.com/blog/difference-sha-1-sha-2-sha-256-hash-algorithms/
+- https://stackoverflow.com/questions/10070293/choosing-a-hash-function-for-best-performance
+- https://stackoverflow.com/questions/27970431/using-sha-256-with-nodejs-crypto
+- https://nodejs.org/en/knowledge/cryptography/how-to-use-crypto-module/
+- https://www.w3schools.com/nodejs/ref_crypto.asp
+
+
 ## Autres
 - https://thisdavej.com/copy-table-in-excel-and-paste-as-a-markdown-table/
 
