@@ -18,6 +18,8 @@ De plus, des logs de la base de données seront sauvegardés. La base de donnée
 
 Afin d'éviter des injections SQL, nous utilisons des _placeholders_ pour faire nos requêtes SQL. Ce qui empêche l'injection des données SQL via les champs textes.
 
+Dans le but d'éviter que les mots de passes puissent être vulnérables à d'éventuelles attaques, nous avons haché ceux-ci en _SHA3_ afin qu'il ne puisse être lisibles par quiconque de mal intentionné.
+
 # Token
  
 Pour approfondir la sécurité et le routing de notre site, nous avons dû limiter l'accès aux pages garderie et secrétariat seulement pour les utilisateurs ayant accès à ces pages. Dans ce but, nous avons décidé d'implémenter un système de token.
