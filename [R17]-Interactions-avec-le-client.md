@@ -25,3 +25,19 @@ Présentation de l'avancement dans les pages Garderie et Secrétariat.
 - Secrétariat : Ajout de la fonctionnalité permettant d'ajouter un nouvel élève.
 ### Retour du client :
 Le client reformule son souhait de pouvoir consulter le tableau de _Garderie_ par semaine et non toutes les arrivées et départs en une seule fois. Il souhaite également que les problèmes par rapport à l'ajout d'élèves soit  réglées.
+
+## Mercredi 27 mai 2020
+### Présentation faite au client : 
+Nous avons présenté l'application dans son ensemble en précisant quels points n'avaient pas encore été développé par rapport au cahier des charges initial. A savoir : 
+- Vérification des heures entrées pour la garderie dans l'interface _Garderie_
+- Ajout d'un élève via l'interface _Direction_
+
+### Retour du client : 
+Merci pour votre démo très vivante de ce programme de garderie qui sera très utile pour nos écoles. Après les discussions que nous avons eues il y a quelques mois d'ici, c'est très agréable de voir le produit fini.
+
+J'apprécie beaucoup le coté intuitif pour introduire les élèves et les heures de garderie.
+La mise en page est claire tout en restant sobre.
+
+Afin d'améliorer encore, j'aimerais que :
+- la police de caractère soit identique partout (avoir de grandes lettres partout)
+- il y ait une vérification des plages horaire des heures (pas avant 6:30 le matin, pas après 19h le soir). Cela pourrait éviter une mauvaise introduction par mégarde. 
