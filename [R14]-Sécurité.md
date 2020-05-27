@@ -30,6 +30,12 @@ A chaque appel de page, nous vérifions que les droits sont respectés et si la 
 
 Pour les tokens, nous avons utilisés JWT(JSON web token), et les tokens sont placés dans une base de données mySql puis supprimés à chaque fin d'utilisation. La vérification de ses token se fait via le middleware, une fonction appelée dès que l'on charge une page.
 
+# HTPPS
+Lors de notre dernier coaching, il nous a été demander de mettre le site en HTPPS, même si celui-ci ne sera utilisé qu'en interne.<br>
+Nous avons ajouté cette sécurité en local. Celle-ci fonctionne en local (voir branche [HTTPS](https://github.com/GGEphec/DevWebGr29/tree/HTTPS)), bien que nos navigateur nous informe que les certificats ne sont pas valides car non officiels.<br>
+Afin de ne pas bloquer l'utilisation de l'application en ligne, nous n'avons pas mergé cette branche avec la master car des erreurs de certificats sont plus parlante à notre client qu'un site en http.
+
+
 # Version des logiciels et modules utilisés
 
 Version webstorm utilisée pour le dévelloppement<br>
