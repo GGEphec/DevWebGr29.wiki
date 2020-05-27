@@ -33,7 +33,7 @@ Pour les tokens, nous avons utilisés JWT(JSON web token), et les tokens sont pl
 # HTPPS
 Lors de notre dernier coaching, il nous a été demander de mettre le site en HTPPS, même si celui-ci ne sera utilisé qu'en interne.<br>
 Nous avons ajouté cette sécurité et nous l'avons testée en local. Celle-ci fonctionne (voir branche [HTTPS](https://github.com/GGEphec/DevWebGr29/tree/HTTPS)). Cependant, nos navigateur nous informe que les certificats ne sont pas valides car non officiels.<br>
-Afin de ne pas restreindre l'utilisation de l'application en ligne, nous n'avons pas mergé cette branche avec la master car des erreurs de certificats sont plus allarmantes pour un utilisateur qu'un site en http. En effet, quelques sites officiels sont encore en http sans que cela ne pose de problèmes aux utilisateurs.
+Afin de ne pas restreindre l'utilisation de l'application en ligne, nous n'avons pas mergé cette branche avec la master car des erreurs de certificats sont plus alarmantes pour un utilisateur qu'un site en http. En effet, quelques sites officiels sont encore en http sans que cela ne pose de problèmes aux utilisateurs.
 
 
 # Version des logiciels et modules utilisés
