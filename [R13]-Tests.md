@@ -7,7 +7,7 @@ Les tests que nous avons effectués ont été différents en fonction des métho
 Ceux-ci sont au nombre de 3 et permettent d'évaluer le fonctionnement correcte de notre API au travers de différents cas de figure.
 - Le premier est un test vérifiant que le temps de réponse est inférieur à une valeur déterminée, dans ce cas 200ms. Cela nous permet de nous assurer que l'accessibilité se fait dans des délais raisonnables.
 - Le second test vérifie que le code de status renvoyé par notre API est bien "200". Ce qui signifie que la requête effectuée a été exécutée avec succès.
-- Le troisième et dernier test que nous avons effectué sur notre méthode _GET_ est un test vérifiant que la réponse renvoyée par l'API correspond bien à ce qui était attendu. Par exemple dans le cas d'un "GET eleve" cela nous renvois bien les informations détaillées des élèves. Pour ce test la vérification se fait sur les données d'un élève (déterminé aléatoirement).
+- Le troisième et dernier test que nous avons effectué sur notre méthode _GET_ est un test vérifiant que la réponse renvoyée par l'API correspond bien à ce qui était attendu. Par exemple dans le cas d'un "GET eleve" cela nous renvoie bien les informations détaillées des élèves. Pour ce test la vérification se fait sur les données d'un élève (déterminé aléatoirement).
 
 ### Les tests effectués pour les méthodes _POST_ de l'API
 Pour la méthode _POST_ de notre API, nous avons implémenté un seul test similaire au premier test effectué sur la méthode _GET_.
