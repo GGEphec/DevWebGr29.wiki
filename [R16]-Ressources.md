@@ -21,6 +21,7 @@
 - https://medium.com/@jtearl188/preventing-sql-injection-on-node-js-cc8773fa265c
 - https://www.w3schools.com/nodejs/nodejs_mysql_where.asp
 - https://www.technicalkeeda.com/nodejs-tutorials/how-to-prevent-sql-injection-in-nodejs
+- https://www.digitalocean.com/community/tutorials/how-to-create-a-new-user-and-grant-permissions-in-mysql
 
 ## Pug
 - https://blog.ippon.fr/2018/07/03/introduction-a-pug/
@@ -63,6 +64,13 @@
 - https://stackoverflow.com/questions/27970431/using-sha-256-with-nodejs-crypto
 - https://nodejs.org/en/knowledge/cryptography/how-to-use-crypto-module/
 - https://www.w3schools.com/nodejs/ref_crypto.asp
+
+## Déploiement sur serveur
+- https://sysally.com/blog/deploy-node-js-and-mysql-in-docker-container/
+- https://medium.com/@niratattri/building-a-node-js-application-and-deploying-through-docker-meet-docker-aa8ae677ea12
+- https://stackoverflow.com/questions/50575592/building-a-docker-with-mysql-and-nodejs
+- https://stackoverflow.com/questions/41067032/how-to-stop-relaunch-docker-container-without-losing-the-changes
+- https://docs.docker.com/engine/reference/commandline/commit/
 
 
 ## Autres
